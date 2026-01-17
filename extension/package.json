@@ -1,0 +1,25 @@
+{
+  "name": "spotify-flac-extension",
+  "version": "1.0.0",
+  "description": "SpotiFLAC extension for downloading Spotify tracks in FLAC quality",
+  "main": "index.js",
+  "scripts": {
+    "example": "node example.js"
+  },
+  "keywords": [
+    "spotify",
+    "flac",
+    "download",
+    "music"
+  ],
+  "author": "SpotiFLAC",
+  "license": "MIT",
+  "dependencies": {
+    "librespot": "^0.2.21"
+  },
+  "files": [
+    "*.js",
+    "manifest.json",
+    "README.md"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "spotify-flac",
+  "name": "Spotify FLAC",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "Download songs directly from Spotify servers in FLAC quality",
+  "author": "SpotiFLAC",
+  "type": [
+    "metadata_provider",
+    "download_provider"
+  ],
+  "permissions": {
+    "network": [
+      "api.spotify.com",
+      "open.spotify.com",
+      "*.spotify.com"
+    ],
+    "storage": true
+  },
+  "settings": [
+    {
+      "key": "username",
+      "type": "string",
+      "label": "Spotify Username",
+      "description": "Your Spotify account username or email",
+      "required": true
+    },
+    {
+      "key": "password",
+      "type": "string",
+      "label": "Spotify Password",
+      "description": "Your Spotify account password",
+      "required": true,
+      "secret": true
+    },
+    {
+      "key": "api_key",
+      "type": "string",
+      "label": "API Key",
+      "description": "Optional Spotify API key for enhanced access",
+      "required": false,
+      "secret": true
+    },
+    {
+      "key": "use_premium",
+      "type": "boolean",
+      "label": "Use Premium Account",
+      "description": "Enable if using a Spotify premium account",
+      "default": false
+    }
+  ],
+  "qualityOptions": [
+    {
+      "id": "FLAC",
+      "label": "FLAC Lossless",
+      "description": "Lossless audio quality (requires premium)"
+    },
+    {
+      "id": "OGG_HIGH",
+      "label": "Ogg Vorbis High",
+      "description": "High quality Ogg Vorbis (320 kbps)"
+    },
+    {
+      "id": "OGG_NORMAL",
+      "label": "Ogg Vorbis Normal",
+      "description": "Normal quality Ogg Vorbis (160 kbps)"
+    },
+    {
+      "id": "OGG_LOW",
+      "label": "Ogg Vorbis Low",
+      "description": "Low quality Ogg Vorbis (96 kbps)"
+    }
+  ],
+  "urlHandler": {
+    "allowedDomains": [
+      "open.spotify.com",
+      "spotify.com"
+    ],
+    "patterns": [
+      "/track/",
+      "/album/",
+      "/artist/",
+      "/playlist/"
+    ]
+  }
+}
